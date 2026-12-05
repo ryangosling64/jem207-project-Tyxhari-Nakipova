@@ -69,11 +69,11 @@ def load_netflix(name: str) -> pd.DataFrame:
 
     path = RAW_DIR / file_name
     try:
-        return pd.read_csv(path, sep="\t")
+        return pd.read_csv(path, sep="\t", parse_dates=["week"])
     except FileNotFoundError:
         print(f"{file_name} not found locally, downloading it.")
         download_file(f"{NETFLIX_BASE_URL}/{file_name}", path)
-        return pd.read_csv(path, sep="\t")
+        return pd.read_csv(path, sep="\t", parse_dates=["week"])
 
 
 def main() -> None:
