@@ -1,0 +1,25 @@
+# --- Data -------------------------------------------------------------
+# Raw downloads are re-created by `python -m src.download`, so they stay
+# out of git. The .gitkeep files keep the empty folders in the repo.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Editors and OS ---------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets (API keys, if you ever need one) -------------------------
+.env

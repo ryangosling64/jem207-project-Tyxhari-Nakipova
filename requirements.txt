@@ -1,0 +1,7 @@
+# Direct dependencies. Before submitting, refresh this with
+#   pip freeze > requirements.txt
+# from inside the activated virtual environment.
+pandas==3.1.2
+requests==2.34.2
+plotly==7.2.0
+ipykernel==7.4.0
