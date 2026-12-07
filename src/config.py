@@ -19,3 +19,13 @@ NETFLIX_FILES = {
     "countries": "all-weeks-countries.tsv",
     "global": "all-weeks-global.tsv",
 }
+
+# Country data
+OWID_BASE_URL = "https://ourworldindata.org/grapher"
+OWID_CHARTS = {
+    "population_age": "population-by-age-group",
+    "freedom_expression": "freedom-of-expression-index",
+    "migrant_share": "migrant-stock-share",
+    "gdp_pc": "gdp-per-capita-worldbank",
+    "trade_share": "trade-as-share-of-gdp",
+}
