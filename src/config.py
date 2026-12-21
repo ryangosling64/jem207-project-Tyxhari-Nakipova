@@ -28,4 +28,6 @@ OWID_CHARTS = {
     "migrant_share": "migrant-stock-share",
     "gdp_pc": "gdp-per-capita-worldbank",
     "trade_share": "trade-as-share-of-gdp",
+    "liberal_dem": "liberal-democracy-index",
+    "happiness": "happiness-cantril-ladder",
 }
